@@ -1,0 +1,44 @@
+# Flutter / Dart generated files
+.dart_tool/
+.packages
+.pub/
+.pub-cache/
+build/
+coverage/
+.flutter-plugins
+.flutter-plugins-dependencies
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+
+# Android generated / local files
+android/.gradle/
+android/local.properties
+android/key.properties
+android/app/debug/
+android/app/profile/
+android/app/release/
+android/captures/
+android/app/.cxx/
+.kotlin/
+*.jks
+*.keystore
+
+# Local environment secrets
+.env
+.env.*
+!.env.example
+
+# Node proxy
+server/node_modules/
+server/package-lock.json
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+*.log
